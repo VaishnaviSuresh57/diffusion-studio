@@ -167,14 +167,20 @@ Generation performance depends on available GPU memory, image resolution, and in
 
 ## Screenshots
 
-Add screenshots of the actual running application here.
+### 1. Image Generation Studio
+The main workspace for entering prompts and configuring generation parameters.
 
-```text
-docs/screenshots/
-├── home.png
-├── generated-image.png
-└── gallery.png
-```
+![Image Generation Studio](docs/screenshots/home.png)
+
+### 2. Generated Image
+Preview and download images generated using Stable Diffusion.
+
+![Generated Image](docs/screenshots/generated-image.png)
+
+### 3. Image Gallery
+Browse, download, reuse settings, and delete previously generated images.
+
+![Image Gallery](docs/screenshots/gallery.png)
 
 ## Future Enhancements
 

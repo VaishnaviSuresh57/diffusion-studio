@@ -7,7 +7,7 @@ A full-stack AI image generation application built using **Stable Diffusion v1.5
 - **Text-to-Image Generation:** Generate images from natural-language prompts using a pretrained Stable Diffusion model.
 - **Generation Controls:** Customize image dimensions, inference steps, guidance scale, negative prompts, and random seed.
 - **Persistent Gallery:** Browse previously generated images with their generation details.
-- **Reuse Settings:** Restore the settings used for a previous generation.
+- **Reuse Settings:** Restore settings used for a previous generation.
 - **Image Preview:** View generated images in an enlarged preview.
 - **Download Images:** Save generated images locally.
 - **Delete Images:** Permanently remove generated images from the gallery and backend storage.
@@ -52,8 +52,7 @@ diffusion-studio/
 │   ├── metadata_manager.py
 │   ├── model_loader.py
 │   ├── requirements.txt
-│   ├── generated_images/
-│   └── image_metadata.json
+│   └── generated_images/
 ├── frontend/
 │   ├── src/
 │   ├── public/
@@ -72,12 +71,12 @@ diffusion-studio/
 - Python 3.10 or later
 - Node.js and npm
 - Git
-- NVIDIA GPU with compatible CUDA support (recommended for faster generation)
+- Compatible NVIDIA GPU and CUDA support (recommended)
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/VaishnaviSuresh57/diffusion-studio.git
 cd diffusion-studio
 ```
 
@@ -121,11 +120,9 @@ npm install
 npm run dev
 ```
 
-Open:
+Open `http://localhost:5173`.
 
-`http://localhost:5173`
-
-Keep both the backend and frontend terminals running while using the application.
+Keep both backend and frontend terminals running while using the application.
 
 ## API Endpoints
 
@@ -168,16 +165,19 @@ Generation performance depends on available GPU memory, image resolution, and in
 ## Screenshots
 
 ### 1. Image Generation Studio
+
 The main workspace for entering prompts and configuring generation parameters.
 
 ![Image Generation Studio](docs/screenshots/home.png)
 
 ### 2. Generated Image
+
 Preview and download images generated using Stable Diffusion.
 
 ![Generated Image](docs/screenshots/generated-image.png)
 
 ### 3. Image Gallery
+
 Browse, download, reuse settings, and delete previously generated images.
 
 ![Image Gallery](docs/screenshots/gallery.png)

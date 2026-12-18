@@ -5,9 +5,6 @@ A full-stack AI image generation application built using **Stable Diffusion v1.5
 
 Generate images from text prompts, customize generation settings, and manage previously generated images through a persistent gallery.
 
-<p align="center">
-  <img src="docs/screenshots/banner.png" alt="Diffusion Studio Banner" width="100%">
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
